@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
-    "time": 1257,
-    "timeDay": 916,
-    "timeWeek": 860,
-    "timeMonth": 855,
-    "timeYear": 1257,
+    "time": 1252,
+    "timeDay": 998,
+    "timeWeek": 858,
+    "timeMonth": 861,
+    "timeYear": 1252,
     "dailyMinutesDown": {
       "2026-10-23": 171
     }
@@ -25,16 +25,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/netzor.com.br.ico",
     "slug": "netzor-backup",
     "status": "up",
-    "uptime": "99.77%",
+    "uptime": "99.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.77%",
-    "time": 5013,
-    "timeDay": 4842,
-    "timeWeek": 4652,
-    "timeMonth": 4493,
-    "timeYear": 5013,
+    "uptimeYear": "99.78%",
+    "time": 5014,
+    "timeDay": 4811,
+    "timeWeek": 4947,
+    "timeMonth": 4540,
+    "timeYear": 5014,
     "dailyMinutesDown": {
       "2026-10-23": 170
     }
