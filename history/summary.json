@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/netzor.com.br.ico",
     "slug": "plataforma-netzor",
     "status": "up",
-    "uptime": "99.77%",
+    "uptime": "99.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.77%",
-    "time": 1252,
-    "timeDay": 998,
-    "timeWeek": 858,
-    "timeMonth": 861,
-    "timeYear": 1252,
+    "uptimeYear": "99.78%",
+    "time": 1242,
+    "timeDay": 661,
+    "timeWeek": 861,
+    "timeMonth": 859,
+    "timeYear": 1242,
     "dailyMinutesDown": {
       "2026-10-23": 171
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
-    "time": 5014,
-    "timeDay": 4811,
-    "timeWeek": 4947,
-    "timeMonth": 4540,
-    "timeYear": 5014,
+    "time": 5001,
+    "timeDay": 4196,
+    "timeWeek": 4902,
+    "timeMonth": 4549,
+    "timeYear": 5001,
     "dailyMinutesDown": {
       "2026-10-23": 170
     }
